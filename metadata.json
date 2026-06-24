@@ -1,0 +1,6 @@
+{
+  "name": "Analisis Kemiskinan Ekstrem Aceh",
+  "description": "Dashboard interaktif peta wilayah Kabupaten/Kota Provinsi Aceh dan analisis grafik data Kemiskinan Ekstrem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
